@@ -29,7 +29,7 @@ const INITIAL_CANDIDATES = {
 };
 
 const FACULTIES = ["Engineering", "Science", "Law"];
-const TABS = ["overview", "candidates", "voters", "results", "settings"];
+// const TABS = ["overview", "candidates", "voters", "results", "settings"];
 
 function voteKey(admission) { return `voted_${admission.toUpperCase()}`; }
 
