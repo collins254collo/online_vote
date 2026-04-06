@@ -15,7 +15,6 @@ const INITIAL_CANDIDATES = {
     { id: 2, name: "Brian Omondi",  year: "4th Year", admission: "ENG2020014", manifesto: "Mentorship programs and Wi-Fi fixes.", initials: "BO", color: "#f7914f", votes: 6 },
     { id: 3, name: "Carol Mutua",   year: "3rd Year", admission: "ENG2021022", manifesto: "Innovation hub and licensed software access.", initials: "CM", color: "#4fc97f", votes: 2 },
   ],
-  
   Science: [
     { id: 4, name: "David Kimani",  year: "2nd Year", admission: "SCI2023007", manifesto: "Research grants and a student science journal.", initials: "DK", color: "#a04ff7", votes: 5 },
     { id: 5, name: "Esther Njeri",  year: "3rd Year", admission: "SCI2022003", manifesto: "Library hours and peer-tutoring circles.", initials: "EN", color: "#f74f7a", votes: 3 },
@@ -29,7 +28,6 @@ const INITIAL_CANDIDATES = {
 };
 
 const FACULTIES = ["Engineering", "Science", "Law"];
-// const TABS = ["overview", "candidates", "voters", "results", "settings"];
 
 function voteKey(admission) { return `voted_${admission.toUpperCase()}`; }
 
@@ -99,7 +97,6 @@ export default function AdminPage() {
     showToast(`${admission} can now vote again.`);
   };
 
-  const allCandidates = Object.entries(candidates).flatMap(([f, cs]) => cs.map(c => ({ ...c, faculty: f })));
   const winner = (faculty) => {
     const cs = candidates[faculty];
     if (!cs.length) return null;
