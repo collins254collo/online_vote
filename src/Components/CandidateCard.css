@@ -1,0 +1,68 @@
+.candidate{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.2s ease;
+    background-color: turquoise;
+    
+}
+.candidate:hover{
+    transform: scale(1.05);
+}
+.candidate img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    object-fit: cover;
+    
+}
+.candidate h3{
+    margin: 10px 0;
+    font-size: 18px;
+    color: black;
+}
+.candidate button{
+    padding: 10px 20px;
+    background-color: tomato;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 5px;
+    width: 60%;
+}
+.candidate button:hover{
+    background-color: blue;
+    color: white;
+    border: 1px solid black;
+    font-weight: bold;
+}
+.candidate button:disabled{
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.progress{
+    width: 100%;
+    background-color: white;
+    border-radius: 20px;
+    margin-top: 10px;
+    height: 20px;
+    border: 2px solid #0868cf;
+    text-align: center;
+}
+
+.progress-bar{
+    height: 20px;
+    background-color: green;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    line-height: 20px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+ 
